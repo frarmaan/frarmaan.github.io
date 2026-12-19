@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frarmaan Studio · Grafik tasarım ve 3D görselleştirme</title>
+<meta name="description" content="Frarmaan Studio: grafik tasarım, baskı, 3D ürün görselleştirme ve yapay zekâ destekli reklam görselleri. İstanbul.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#">Frarmaan<span>Studio</span></a>
+  <nav><a href="#isler">İşler</a><a href="#hakkinda">Hakkında</a><a href="#iletisim">İletişim</a></nav>
+</header>
+
+<section class="hero">
+  <p class="eyebrow">İstanbul · 2010'dan beri</p>
+  <h1>Grafik tasarım, baskı ve <em>3D ürün görselleştirme.</em></h1>
+  <p class="lead">Sosyal medya, afiş, el ilanı ve katalog tasarımından Cinema 4D ve Redshift ile ürün sahnelerine, yapay zekâ destekli reklam görsellerine kadar markanın görsel dilini baştan sona kuruyorum.</p>
+</section>
+
+<main id="isler">
+  <article class="project">
+    <div class="project-head">
+      <span class="num">01</span>
+      <div>
+        <h2>Adabilgen Akademi</h2>
+        <p class="meta">Bursluluk ve Kabul Sınavı kampanyası · Aralık 2026</p>
+      </div>
+      <p class="desc">Üniversite hazırlık kursu için tek bir kampanya dili: Instagram postu, hareketli story, 5x2 m branda, 50x70 afiş ve çift yüz A5 el ilanı. Aynı kurgu dijitalden baskıya her ölçüye uyarlandı.</p>
+    </div>
+    <div class="grid">
+      <figure class="w2"><img src="img/adabilgen/branda.jpg" alt="Adabilgen Akademi bursluluk sınavı branda tasarımı, 5x2 metre" loading="lazy" data-full><figcaption>Branda · 500x200 cm</figcaption></figure>
+      <figure><img src="img/adabilgen/post.jpg" alt="Adabilgen Akademi bursluluk sınavı Instagram postu" loading="lazy" data-full><figcaption>Instagram post · 4:5</figcaption></figure>
+      <figure><video src="img/adabilgen/story-hareketli.mp4" poster="img/adabilgen/story.jpg" autoplay muted loop playsinline></video><figcaption>Hareketli story · 9:16</figcaption></figure>
+      <figure><img src="img/adabilgen/afis.jpg" alt="Adabilgen Akademi bursluluk sınavı afişi, 50x70 cm" loading="lazy" data-full><figcaption>Afiş · 50x70 cm</figcaption></figure>
+      <figure><img src="img/adabilgen/el-ilani-on.jpg" alt="Adabilgen Akademi A5 el ilanı ön yüz" loading="lazy" data-full><figcaption>A5 el ilanı · ön yüz</figcaption></figure>
+      <figure><img src="img/adabilgen/el-ilani-arka.jpg" alt="Adabilgen Akademi A5 el ilanı arka yüz" loading="lazy" data-full><figcaption>A5 el ilanı · arka yüz</figcaption></figure>
+    </div>
+  </article>
+  <!-- Yeni projeler buraya, en yenisi en üstte olacak şekilde eklenir. -->
+</main>
+
+<section id="hakkinda" class="about">
+  <h3>Hakkında</h3>
+  <p>Ben Ayfer Armağan. 2010'dan beri grafik tasarımcıyım. Kurumsal markalar için sosyal medya, web içeriği, çok dilli katalog ve kartela üretiyorum, baskı süreçlerini dosyadan matbaaya kadar yönetiyorum. Cinema 4D ve Redshift ile sahne, malzeme ve render işleri yapıyor, ürün animasyonları hazırlıyorum. Frarmaan Studio bu işleri serbest olarak sunduğum stüdyom.</p>
+  <ul class="services"><li>Sosyal medya tasarımı</li><li>Afiş, branda, el ilanı</li><li>Katalog ve baskı</li><li>3D ürün görselleştirme</li><li>Ürün animasyonu</li><li>Yapay zekâ destekli reklam</li></ul>
+</section>
+
+<footer id="iletisim" class="contact">
+  <h3>Bir işiniz mi var?</h3>
+  <a class="mail" href="mailto:frarmaan@gmail.com">frarmaan@gmail.com</a>
+  <p class="small">© 2026 Frarmaan Studio</p>
+</footer>
+
+<div class="lightbox" hidden><img alt=""></div>
+<script>
+const lb=document.querySelector('.lightbox'),li=lb.querySelector('img');
+document.querySelectorAll('img[data-full]').forEach(i=>i.addEventListener('click',()=>{li.src=i.src;li.alt=i.alt;lb.hidden=false;}));
+lb.addEventListener('click',()=>lb.hidden=true);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.hidden=true;});
+</script>
+</body>
+</html>
