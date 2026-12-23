@@ -45,3 +45,28 @@ h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:32px}
   .about{grid-template-columns:1fr}.services{grid-column:1}
   nav a{margin-left:16px}
 }
+/* Kategoriler */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.chips a{margin-left:0;border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:13px;color:#3d3a36;background:rgba(255,255,255,.4)}
+.chips a:hover{border-color:var(--ink);color:var(--ink)}
+.cat{border-top:1px solid var(--ink);padding:40px 0 96px;scroll-margin-top:72px}
+.cat-head{display:grid;grid-template-columns:60px 1fr 1.2fr;gap:24px;align-items:start;margin-bottom:40px}
+.project.inner{border-top:1px solid var(--line);padding:32px 0 56px;margin-bottom:24px}
+.project.inner .project-head{grid-template-columns:1fr 1.2fr}
+.pname{font-size:clamp(26px,3vw,36px);line-height:1.1}
+.stack{display:grid;grid-template-columns:1fr;gap:24px}
+.grid-v{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.grid-v video{aspect-ratio:16/9;object-fit:contain;background:#111}
+.exp{grid-column:2;margin-top:32px}
+.exp h4{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500;margin:24px 0 12px}
+.exp dl{display:grid;grid-template-columns:130px 1fr;gap:6px 20px;font-size:15px}
+.exp dt{color:var(--muted)}
+.tools{font-size:15px;color:#3d3a36;max-width:680px}
+@media (max-width:820px){
+  .cat-head{grid-template-columns:1fr;gap:8px}
+  .project.inner .project-head{grid-template-columns:1fr}
+  .grid-v{grid-template-columns:1fr;gap:12px}
+  .stack{gap:12px}
+  .exp{grid-column:1}.exp dl{grid-template-columns:100px 1fr;font-size:14px}
+  .chips{margin-top:28px}
+}
