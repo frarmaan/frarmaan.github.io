@@ -29,6 +29,7 @@ figcaption{font-size:13px;color:var(--muted);margin-top:10px}
 .about{padding:96px clamp(20px,5vw,64px);border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 2fr;gap:24px}
 h3{font-family:Inter,system-ui,sans-serif;font-weight:700;letter-spacing:-.03em;font-size:32px}
 .about p{max-width:680px;font-size:17px;color:#3d3a36}
+.tools+.tools{margin-top:12px}
 .about-text{grid-column:2;display:grid;gap:16px;align-content:start}.services{align-self:start}
 .services{grid-column:2;list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
 .services li{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px}
