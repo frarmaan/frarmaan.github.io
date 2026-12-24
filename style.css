@@ -4,11 +4,12 @@ html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 .top{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:20px clamp(20px,5vw,64px);background:rgba(244,241,236,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.logo{font-weight:600;letter-spacing:.02em}
+.logo{font-weight:600;letter-spacing:.01em;font-size:20px}
 .logo span{font-family:Inter,system-ui,sans-serif;font-weight:700;letter-spacing:-.03em;margin-left:4px;font-size:1.15em}
 nav a{margin-left:28px;font-size:14px;color:var(--muted)}
 nav a:hover{color:var(--ink)}
 .hero{padding:clamp(72px,14vw,160px) clamp(20px,5vw,64px) clamp(56px,8vw,96px);max-width:1200px}
+.brand{font-size:clamp(30px,4.2vw,48px);font-weight:600;letter-spacing:-.01em;line-height:1.1;margin-bottom:clamp(24px,3vw,36px)}.brand span{font-weight:800;letter-spacing:-.03em}
 .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:24px}
 h1{font-family:Inter,system-ui,sans-serif;font-weight:700;letter-spacing:-.03em;letter-spacing:-.02em;font-size:clamp(44px,7.5vw,104px);line-height:1;letter-spacing:-.01em}
 h1 em{color:var(--accent)}
