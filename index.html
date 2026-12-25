@@ -201,9 +201,24 @@
 </section>
 
 <footer id="iletisim" class="contact">
-  <h3>Bir işiniz mi var?</h3>
-  <a class="mail" href="mailto:frarmaan@gmail.com">frarmaan@gmail.com</a>
-  <p class="small">© 2026 Frarmaan Studio</p>
+    <div class="contact-grid">
+      <div>
+        <h3>Bir işiniz mi var?</h3>
+        <a class="mail" href="mailto:frarmaan@gmail.com">frarmaan@gmail.com</a>
+      </div>
+      <form class="cform" action="https://formsubmit.co/frarmaan@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="Frarmaan Studio sitesinden yeni mesaj">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+        <label>Adınız<input type="text" name="Ad" required></label>
+        <label>E-posta<input type="email" name="email" required></label>
+        <label>Mesajınız<textarea name="Mesaj" rows="5" required></textarea></label>
+        <button type="submit">Gönder</button>
+        <p class="cform-note" aria-live="polite"></p>
+      </form>
+    </div>
+    <p class="small">© 2026 Frarmaan Studio</p>
 </footer>
 
 <div class="lightbox" hidden role="dialog" aria-modal="true" aria-label="İş görseli">
@@ -230,6 +245,14 @@ document.addEventListener('keydown',ev=>{if(lb.hidden)return;if(ev.key==='Escape
 let x0=null;lb.addEventListener('touchstart',ev=>{x0=ev.touches[0].clientX},{passive:true});
 lb.addEventListener('touchend',ev=>{if(x0===null)return;const dx=ev.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)go(dx<0?1:-1);x0=null;});
 })();
+</script>
+<script>
+(()=>{const f=document.querySelector('.cform');if(!f)return;const n=f.querySelector('.cform-note'),b=f.querySelector('button');
+f.addEventListener('submit',async ev=>{ev.preventDefault();b.disabled=true;n.textContent='Gönderiliyor...';
+try{const r=await fetch('https://formsubmit.co/ajax/frarmaan@gmail.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});
+const j=await r.json();if(r.ok&&String(j.success)!=='false'){f.reset();n.textContent='Teşekkürler, mesajınız ulaştı. En kısa sürede dönüş yapacağım.';}else{throw 0}}
+catch(e){n.textContent='Mesaj gönderilemedi. frarmaan@gmail.com adresine doğrudan yazabilirsiniz.';}
+b.disabled=false;});})();
 </script>
 </body>
 </html>
